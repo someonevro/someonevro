@@ -4,6 +4,8 @@ First-year Electronics and Telecommunication Engineering (EXTC) student at St. F
 
 **Looking for:** a hands-on internship after my semester exams in January 2027, in Linux / systems administration, IT infrastructure, or entry-level cybersecurity / SOC.
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/varma-adityain2008)
+
 ## What I can do
 
 - **Linux (strongest area):** CachyOS is my daily desktop, and I try other distros. I work in the terminal (Fish and Bash), manage services and packages, and fix my own system when it breaks.

@@ -17,11 +17,15 @@ I use Claude Code daily, and these projects lean on it heavily. I'm not presenti
 
 **[Helium++](https://github.com/someonevro/heliumpp)**: custom builds of the Helium (Chromium) browser, in alpha.
 The patches and scripts are AI-written under my direction. My side is the practical work: managing releases, packaging, reading patches and keeping builds working. There have been 12 public alpha releases so far. Linux ships as a self-updating AppImage, and the Windows and macOS builds run on GitHub Actions.
+<br>Links: [README](https://github.com/someonevro/heliumpp#readme) · [Releases](https://github.com/someonevro/heliumpp/releases)
 
-**[PrintLoop](https://github.com/harshit-nimje/printloop)** ([live](https://printloop.pages.dev)): a web app for sending print jobs from phones to campus print shops.
+**[PrintLoop](https://github.com/harshit-nimje/printloop)**: a web app for sending print jobs from phones to campus print shops.
 A Prayas college project, in a repository owned by [Harshit Nimje](https://github.com/harshit-nimje). I worked on backend email verification and bug fixes, mainly by using Claude Code to scaffold and fix, then testing the results.
+<br>Links: [README](https://github.com/harshit-nimje/printloop#readme) · [Live app](https://printloop.pages.dev)
 
 **[Zephium for Linux](https://github.com/someonevro/zephium-linux)**: an unofficial Linux build of the Zephium browser.
 It is a small port, about 50 lines on top of upstream, with the code changes made by Claude Code. The browser itself is the work of the Zephium developers.
+<br>Links: [README](https://github.com/someonevro/zephium-linux#readme) · [Releases](https://github.com/someonevro/zephium-linux/releases)
 
 **[AEGIS-01](https://aegis-01.pages.dev)**: an interactive web design concept for a wearable vision helmet, hosted on Cloudflare Pages. Built with Claude Code. It is a design exercise, not a real product.
+<br>Links: [Live site](https://aegis-01.pages.dev)

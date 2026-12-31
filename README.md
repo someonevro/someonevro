@@ -21,6 +21,10 @@ I use Claude Code daily, and these projects lean on it heavily. I'm not presenti
 The patches and scripts are AI-written under my direction. My side is the practical work: managing releases, packaging, reading patches and keeping builds working. There have been 12 public alpha releases so far. Linux ships as a self-updating AppImage, and the Windows and macOS builds run on GitHub Actions.
 <br>Links: [README](https://github.com/someonevro/heliumpp#readme) · [Releases](https://github.com/someonevro/heliumpp/releases)
 
+**[Relay Nine](https://www.roblox.com/games/130520858435041)**: a first-person survival horror game on Roblox. Your ship crashes on the moon and you have twelve days to get the crew home.
+I came up with the idea, made the story and design calls, and playtested it. Claude Code wrote the Luau and helped make the art, sound and voices.
+<br>Links: [Play on Roblox](https://www.roblox.com/games/130520858435041)
+
 **[PrintLoop](https://github.com/harshit-nimje/printloop)**: a web app for sending print jobs from phones to campus print shops.
 A Prayas college project, in a repository owned by [Harshit Nimje](https://github.com/harshit-nimje). I worked on backend email verification and bug fixes, mainly by using Claude Code to scaffold and fix, then testing the results.
 <br>Links: [README](https://github.com/harshit-nimje/printloop#readme) · [Live app](https://printloop.pages.dev)

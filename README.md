@@ -11,7 +11,6 @@ First-year Electronics and Telecommunication Engineering (EXTC) student at St. F
 - **Linux (strongest area):** CachyOS is my daily desktop, and I try other distros. I work in the terminal, manage services and packages, and fix my own system when it breaks.
 - **Homelab:** I built, upgraded and maintain my own home server: hardware, storage, local networking, Tailscale and self-hosted services.
 - **Programming:** foundational C from college and basic Python. I'm comfortable reading code I didn't write.
-- **Learning next:** networking fundamentals.
 
 ## Projects
 
